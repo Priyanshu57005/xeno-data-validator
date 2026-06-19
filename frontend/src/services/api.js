@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API =
-  "http://localhost:5000/api";
+  "https://xeno-data-validator-mdmc.onrender.com/api";
 
 export const uploadCSV = (file) => {
   const formData = new FormData();

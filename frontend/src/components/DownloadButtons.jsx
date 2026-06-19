@@ -1,16 +1,21 @@
 function DownloadButtons() {
+  const BASE_URL =
+    "https://xeno-data-validator-mdmc.onrender.com/api";
+
   return (
     <div>
       <a
-        href="http://localhost:5000/api/download/cleaned"
+        href={`${BASE_URL}/download/cleaned`}
         target="_blank"
+        rel="noreferrer"
       >
         <button>Download Clean CSV</button>
       </a>
 
       <a
-        href="http://localhost:5000/api/download/errors"
+        href={`${BASE_URL}/download/errors`}
         target="_blank"
+        rel="noreferrer"
       >
         <button>Download Error CSV</button>
       </a>

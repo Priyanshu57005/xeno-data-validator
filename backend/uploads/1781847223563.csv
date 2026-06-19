@@ -1,0 +1,5 @@
+order_id,country,phone,transaction_date,payment_mode
+1,India,9876543210,12-06-2025,UPI
+2,India,12345,12-06-2025,Cash
+3,Singapore,12345678,2025-06-12,Card
+4,USA,999,2025-06-12,Crypto
